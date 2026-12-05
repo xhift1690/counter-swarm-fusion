@@ -6,7 +6,7 @@ A self-contained prototype of a SAPIENT-aligned multi-sensor fusion and tracking
 
 This project is scoped intentionally as a fusion software prototype. It does not contain sensor design, jamming, or interceptor logic. The goal is to demonstrate the architecture used by a real C-UAS fusion and command-and-control layer. See the Design Notes section below for details.
 
-**Live site:** https://counter-swarm-fusion.fly.dev/ (interactive demo at `/demo/`: switch sensors off, add noise, show raw detections and ground truth).
+**Live site:** https://xhift1690-counter-swarm-fusion.static.hf.space/ (interactive demo at `/demo/`: switch sensors off, add noise, show raw detections and ground truth).
 
 ![Live tracking demo](outputs/tracking_demo.gif)
 
