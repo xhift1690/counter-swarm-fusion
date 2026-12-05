@@ -2,7 +2,7 @@
 
 ### Synthetic Multi-Sensor Simulator and Kalman Tracker
 
-A self-contained prototype of a SAPIENT-aligned multi-sensor fusion and tracking engine for counter-drone (C-UAS) systems. The project generates a synthetic drone swarm scenario, simulates noisy multi-sensor observation using radar, passive RF, and EO camera models, fuses cross-sensor detections, tracks objects over time with a Kalman filter, and produces a threat score per track. All of this is exposed through a live API with a browser-based real-time visualization.
+A self-contained prototype of a SAPIENT-aligned multi-sensor fusion and tracking engine for counter-drone (C-UAS) systems. The project generates a synthetic drone swarm scenario, simulates noisy multi-sensor observation using radar, passive RF, and EO camera models, fuses cross-sensor detections, tracks objects over time with a Kalman filter, and produces a threat score per track. This is running live in the below link.
 
 This project is scoped intentionally as a fusion software prototype. It does not contain sensor design, jamming, or interceptor logic. The goal is to demonstrate the architecture used by a real C-UAS fusion and command-and-control layer. See the Design Notes section below for details.
 
